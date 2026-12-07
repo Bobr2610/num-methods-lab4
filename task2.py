@@ -72,7 +72,6 @@ def finite_difference(
         diagonal[i] = -2 - h ** 2 * e / (e + 1)
         upper[i] = 1 - h / (e + 1)
 
-    # Убираем y[2] и y[n - 2] из граничных строк, используя соседние строки.
     diagonal[0] = -3 + lower[0] / upper[1]
     upper[0] = 4 + diagonal[1] / upper[1]
     right[0] = 2 * h * LEFT

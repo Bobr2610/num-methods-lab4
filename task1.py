@@ -17,7 +17,6 @@ def f(
 def exact(
         x: float
 ) -> float:
-    # При замене u = y sin(x) получаем u'' + 4u = 0.
     a = INTERVAL[0]
     y0, z0 = INITIAL
     u0 = y0 * sin(a)
